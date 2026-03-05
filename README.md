@@ -60,7 +60,3 @@ npm run build
 - src/hooks/useTimerChallenge.js: タイマー計算、状態管理、Visibility API 制御ロジック。
 - src/App.jsx: メインUI、プログレスバー、ログ一覧のレンダリング。
 - .vscode/settings.json: エディタにおける Tailwind CSS 構文警告の抑制設定。
-
-## ライセンス
-
-MIT License
